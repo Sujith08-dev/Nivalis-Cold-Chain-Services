@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What We Do | Nivalis Cold Chain Services</title>
+
+  <!-- Tailwind (needed for video styling) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[#0b1120] text-slate-100 font-[Inter]">
+
+<header>
+  <div class="logo-container">
+    <img src="./images/logo_og.png" alt="Nivalis Logo" class="logo">
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">What We Do</a>
+    <a href="about.html">Who We Are</a>
+    <a href="routes.html">Live Tracking</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+</header>
+
+<!-- HERO VIDEO SECTION -->
+<section class="relative w-full h-[70vh] overflow-hidden">
+
+  <video autoplay muted loop playsinline
+         class="absolute top-0 left-0 w-full h-full object-cover">
+    <source src="./videos/Corporate_Logistics_Cold_Chain_Film.mp4" type="video/mp4">
+  </video>
+
+  <!-- Dark overlay -->
+  <div class="absolute inset-0 bg-black/50"></div>
+
+  <!-- Text content -->
+  <div class="relative z-10 flex items-center justify-center h-full text-center px-6">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">
+        What We Do
+      </h1>
+      <p class="text-lg text-slate-200">
+        Precision cold-chain logistics powered by reliability and control.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+  <div class="service-card">
+    <div class="service-icon">❄️</div>
+    <h3>Cold Storage Solutions</h3>
+    <p>Secure temperature-controlled storage for sensitive products.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">🚛</div>
+    <h3>Refrigerated Transportation</h3>
+    <p>Reliable frozen logistics movement across India.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">🌡️</div>
+    <h3>Temperature Monitoring</h3>
+    <p>Continuous logging and compliance tracking.</p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">📦</div>
+    <h3>Warehouse & Distribution</h3>
+    <p>Efficient cold-chain handling and delivery coordination.</p>
+  </div>
+
+</section>
+
+<footer class="text-center py-6 text-slate-400">
+  © 2026 Nivalis Cold Chain Services. All rights reserved.
+</footer>
+
+</body>
+</html>

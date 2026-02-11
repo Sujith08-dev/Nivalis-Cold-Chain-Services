@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Nivalis Cold Chain Services</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[#0b1120] text-slate-100 font-[Inter]">
+
+<!-- NAVBAR -->
+<div class="w-full bg-white shadow-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    
+    <img src="images/logo_og.png" class="site-logo">
+
+    <div class="hidden md:flex space-x-8 items-center text-black">
+      <a href="index.html" class="hover:text-blue-600">Home</a>
+      <a href="services.html" class="hover:text-blue-600">What We Do</a>
+      <a href="about.html" class="hover:text-blue-600">Who We Are</a>
+      <a href="Routes.html" class="hover:text-blue-600">Live Tracking</a>
+      <a href="contact.html" class="hover:text-blue-600 font-semibold">Contact Us</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <h2 class="section-title">Contact Nivalis</h2>
+
+  <p class="section-subtitle">
+    Speak directly with our operations team for temperature-controlled
+    logistics requirements and route planning.
+  </p>
+
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h3>Nivalis Cold Chain Services</h3>
+
+      <p><strong>Operations Leads</strong><br>
+        Mr. Jordan Dsouza<br>
+        Mr. Paarth Suryavanshi
+      </p>
+
+      <p><strong>Location</strong><br>
+        Mumbai, Maharashtra
+      </p>
+
+      <p><strong>Phone</strong><br>
+        +91 8850 979866<br>
+        +91 9702216600
+      </p>
+
+      <p><strong>Email</strong><br>
+        <a href="mailto:transport@nivalisccs.co">
+          transport@nivalisccs.co
+        </a>
+      </p>
+    </div>
+
+    <div class="contact-form-card">
+      <h3>Send an Enquiry</h3>
+
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <input type="email" name="email" placeholder="Email (optional)">
+        <textarea name="message" placeholder="Tell us about your shipment requirement"></textarea>
+        <button type="submit">Request Call</button>
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Nivalis Cold Chain Services. All rights reserved.
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const formData = new FormData(this);
+  const data = Object.fromEntries(formData.entries());
+
+  try {
+    const response = await fetch("http://localhost:3000/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify(data)
+    });
+
+    if (response.ok) {
+      alert("Call request submitted successfully!");
+      this.reset();
+    } else {
+      alert("Server responded but something went wrong.");
+    }
+
+  } catch (err) {
+    console.log(err);
+    alert("Cannot connect to backend server.");
+  }
+});
+</script>
+
+</body>
+</html>
